@@ -67,7 +67,9 @@ export default async function Home() {
         <div className="wrap">
           <div className="tag-line">A lab focused on making you walk smart.</div>
           <p>Sneaker care · Reselling · Legit checks · Buy, sell, source.</p>
-          <p><a href="https://instagram.com/hiddenconceptssneakerlab" target="_blank" rel="noopener" className="link-u">@hiddenconceptssneakerlab</a></p>
+          <p><a href="https://instagram.com/hiddenconceptssneakerlab" target="_blank" rel="noopener" className="link-u">Instagram</a></p>
+          <p><a href="https://bullasoft-store.vercel.app" target="_blank" rel="noopener" className="link-u">Powered by Bullasoft</a></p>
+        
         </div>
       </footer>
     </>
