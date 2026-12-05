@@ -26,7 +26,7 @@ export const products: Product[] = [
   {
     
     storeId: STORE_ID, id: "p2", slug: "nike-air-max-95-neon", brand: "Nike", name: "Air Max 95",
-    colorway: "Neon", price: 3899, condition: "pre-owned", grade: "9/10", status: "available",
+    colorway: "Neon", price: 3899, condition: "new", grade: "10/10", status: "available",
     categories: ["nike", "new-in"], sizes: S([["8", 1], ["9", 1]]),
     description: "Light wear, professionally cleaned in the lab. Fresh insoles.",
     images: ["/products/nike-dunk.webp"], art: { body: "#5b5f66", sole: "#d7dadd", accent: "#c9f31d" }, createdAt: "2026-12-01",
@@ -47,7 +47,7 @@ export const products: Product[] = [
   },
   {
     storeId: STORE_ID, id: "p5", slug: "air-jordan-1-high-chicago", brand: "Jordan", name: "Air Jordan 1 High",
-    colorway: "Chicago", price: 6999, condition: "pre-owned", grade: "8/10", status: "sold",
+    colorway: "Chicago", price: 6999, condition: "new", grade: "10/10", status: "sold",
     categories: ["jordan"], sizes: S([["9", 0]]),
     description: "Sold. Ask us to source your size.",
     images: ["/products/new-balance.webp"], art: { body: "#d62828", sole: "#f3efe6", accent: "#161616" }, createdAt: "2026-11-10",
