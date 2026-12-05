@@ -9,7 +9,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "HC Sneaker Lab | Walk smart", template: "%s | HC Sneaker Lab" },
+  title: { default: "HC Sneaker Lab", template: "%s | HC Sneaker Lab" },
   description: "Legit-checked sneakers, sneaker care, buying, selling and sourcing. A lab focused on making you walk smart.",
   openGraph: { siteName: "HC Sneaker Lab", type: "website" },
 };
