@@ -34,3 +34,8 @@ export async function getProduct(slug: string): Promise<Product | undefined> {
 export async function getComingSoon(): Promise<Product[]> {
   return getProducts({ category: "coming-soon" });
 }
+
+/** Everything, including sold and coming soon. Used by search. */
+export async function getAllProducts(): Promise<Product[]> {
+  return products;
+}
