@@ -19,7 +19,7 @@ export function Header() {
      
       <Logo />
       <div className="right">
-        <Link href="/category/all" className="icon-btn" aria-label="Browse sneakers">
+        <Link href="/search" className="icon-btn" aria-label="Search sneakers">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
         </Link>
         <button className="icon-btn" onClick={() => setOpen(true)} aria-label={`Open bag, ${lines.length} items`}>

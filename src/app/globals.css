@@ -344,3 +344,12 @@ h1, h2, h3 { margin: 0; font-weight: 800; font-stretch: 112%; letter-spacing: -0
 .stage .shoe img { object-position: center !important; }
 .stage .shoe::after { display: none; }
 .stage .glass { display: none; }
+
+/* search */
+.search { padding: 16px; }
+.search-input { width: 100%; padding: 14px 18px; font: inherit; font-size: 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); outline: none; }
+.search-input:focus { border-color: #487677; box-shadow: 0 0 0 3px rgba(72, 118, 119, 0.2); }
+.search-hint { color: var(--ink-dim); margin: 18px 4px; }
+.search-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 10px; margin-top: 18px; }
+.search-grid .card { flex: none; max-width: none; }
+@media (min-width: 720px) { .search-grid { grid-template-columns: repeat(4, 1fr); } }
