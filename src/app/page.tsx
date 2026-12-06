@@ -28,7 +28,7 @@ export default async function Home() {
         <section className="section" style={{ paddingTop: 14 }} aria-label="Featured">
   <div className="hero-grid">
     {heroTiles.map((t, i) => (
-      <Link key={t.href} href={t.href} className={`hero-tile${t.wide ? " wide" : ""}`}>
+      <Link key={t.image} href={t.href} className={`hero-tile${t.wide ? " wide" : ""}`}>
         <Image src={t.image} alt={t.alt} fill priority={i === 0}
           sizes={t.wide ? "(max-width:720px) 100vw, 1100px" : "(max-width:720px) 50vw, 550px"} />
         <span className="label">{t.label}</span>
